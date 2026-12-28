@@ -3,9 +3,9 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [7.0.7-alpha] - unreleased
-
-This is an alpha version! The changes listed here are not final.
+## [7.0.7] - 2026-12-28
+### Changed
+- Internal updates.
 
 ## [7.0.6] - 2026-11-02
 ### Changed
@@ -373,7 +373,7 @@ This is an alpha version! The changes listed here are not final.
 ### Added
 - Initial version.
 
-[7.0.7-alpha]: https://github.com/Automattic/jetpack-changelogger/compare/7.0.6...7.0.7-alpha
+[7.0.7]: https://github.com/Automattic/jetpack-changelogger/compare/7.0.6...7.0.7
 [7.0.6]: https://github.com/Automattic/jetpack-changelogger/compare/7.0.5...7.0.6
 [7.0.5]: https://github.com/Automattic/jetpack-changelogger/compare/7.0.4...7.0.5
 [7.0.4]: https://github.com/Automattic/jetpack-changelogger/compare/7.0.3...7.0.4
